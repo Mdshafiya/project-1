@@ -1,0 +1,101 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Body Styling */
+body {
+  background-color: #f4f4f4;
+color: #333;
+}
+
+/* Header Styling */
+header {
+  background-color: #e23745;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header .logo img {
+  height: 50px;
+}
+
+header ul {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+}
+
+header ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.9s;
+}
+
+header ul li a:hover {
+  color:#ffcc00;
+}
+
+/* Main Section Styling */
+main {
+  background: url('/img/bg.png') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+main p {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+main input {
+  padding: 10px;
+  width: 60%;
+  max-width: 600px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  margin-top: 20px;
+  outline: none;
+}
+
+main input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Footer Styling */
+footer {
+  background-color:#e23745;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  main p {
+    font-size: 1.5rem;
+  }
+
+  main input {
+    width: 80%;
+  }
+
+  header ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
